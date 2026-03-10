@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Academic Writing Assistant</title>
+    <link rel="stylesheet" href="custom.css">
+
+</head>
+<body>
+    <div class="tabs">
+        <button id="brainstorm-button" class="tabs-button active">Brainstorm</button>
+        <button id="rephrase-button" class="tabs-button">Rephrase</button>
+        <button id="review-button" class="tabs-button">Review</button>
+    </div>
+
+    <hr/>
+    <div id="brainstorm" class="tab active">
+        <p class="help-text">
+            This feature helps you brainstorm ideas for writing a compelling paper topic.
+        </p>
+        <p class="help-text">
+            To use this feature, simply specify the research area you're interested in, 
+            and we will provide you with insightful suggestions related to that field.
+        </p>
+        <hr/>
+        <div class="brainstorm-form-box">
+            <label for="brainstorm-input">What research area you're interested in?</label>
+            <input type="text" class="brainstorm-form-text" id="brainstorm-input"></input>
+            <span id="brainstorm-input-button">Brainstorm!</button>
+        </div>
+        <div id="brainstorm-suggestions" class="brainstorm-container" ></div>
+    </div>
+
+    <div id="rephrase" class="tab">
+        <p class="help-text">
+            This feature will rephrases your selected text to improve its clarity, 
+            accuracy, engagement, and overall delivery.
+        </p>
+        <p class="help-text">
+            To use this feature, simply select some text in your document that you want to rephrase 
+            and a confirmation will appear in this task pane
+        </p>
+        <hr/>
+        <div id="rephrase-container"></div>
+    </div>
+
+    <div id="review" class="tab">
+        <p class="help-text">
+            This feature will review your entire document and evaluate it according to the requirements 
+            set by your selected publisher.
+        </p>
+        <p class="help-text">
+            To use this feature, simply fill out the form below of your desired publisher. 
+            We will review the document based on the publisher's requirements and provide you with tailored feedback accordingly.
+        </p>
+        <hr/>
+        <div class="review-form-box">
+            <label for="review-input">Where would you like to publish your document?</label>
+            <input type="text" class="review-form-text" id="review-input"></input>
+            <span id="review-submit-button">Review!</button>
+        </div>
+        <div id="review-container"></div>
+    </div>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<script src="taskpane.js"></script>
+
+</html>
